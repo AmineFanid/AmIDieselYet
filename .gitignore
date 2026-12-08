@@ -1,0 +1,17 @@
+# Local planning notes — kept on disk, never pushed
+docs/_archive/
+
+# Node / Expo
+node_modules/
+.expo/
+dist/
+web-build/
+*.log
+
+# Env
+.env
+.env*.local
+
+# OS
+.DS_Store
+Thumbs.db
